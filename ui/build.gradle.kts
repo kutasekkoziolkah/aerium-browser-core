@@ -28,8 +28,8 @@ android {
 
     sourceSets {
         getByName("main") {
-            // The core API lives one level up in this repository.
-            java.srcDir("../../api/java/src")
+            // The core API lives at the repository root, one level above `ui/`.
+            java.srcDir("../api/java/src")
         }
     }
 }
