@@ -1,0 +1,20 @@
+# Copyright 2026 Aerium Browser
+# SPDX-License-Identifier: GPL-3.0-only
+
+import("//build/config/android/rules.gni")
+
+# Material 3 (Material Components) UI with a true-black AMOLED palette.
+# The core build adds this target to chrome_java through aerium_ui_java.
+android_library("ui_java") {
+  sources = [
+    "java/src/com/aeriumbrowser/android/ui/AeriumUiProvider.java",
+    "java/src/com/aeriumbrowser/android/ui/AmoledUi.java",
+  ]
+
+  deps = [
+    "//aerium/api:api_java",
+    "//build/android:build_java",
+    "//third_party/android_deps:com_google_android_material_material_java",
+    "//third_party/androidx:androidx_annotation_annotation_java",
+  ]
+}

@@ -71,15 +71,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 1
         id: stage
         uses: ./.github/actions/stage
@@ -106,15 +97,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 2
         id: stage
         uses: ./.github/actions/stage
@@ -141,15 +123,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 3
         id: stage
         uses: ./.github/actions/stage
@@ -176,15 +149,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 4
         id: stage
         uses: ./.github/actions/stage
@@ -211,15 +175,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 5
         id: stage
         uses: ./.github/actions/stage
@@ -246,15 +201,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 6
         id: stage
         uses: ./.github/actions/stage
@@ -281,15 +227,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 7
         id: stage
         uses: ./.github/actions/stage
@@ -316,15 +253,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 8
         id: stage
         uses: ./.github/actions/stage
@@ -351,15 +279,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 9
         id: stage
         uses: ./.github/actions/stage
@@ -386,15 +305,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 10
         id: stage
         uses: ./.github/actions/stage
@@ -421,15 +331,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 11
         id: stage
         uses: ./.github/actions/stage
@@ -456,15 +357,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 12
         id: stage
         uses: ./.github/actions/stage
@@ -491,15 +383,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 13
         id: stage
         uses: ./.github/actions/stage
@@ -526,15 +409,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 14
         id: stage
         uses: ./.github/actions/stage
@@ -561,15 +435,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 15
         id: stage
         uses: ./.github/actions/stage
@@ -596,15 +461,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 16
         id: stage
         uses: ./.github/actions/stage
@@ -631,15 +487,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 17
         id: stage
         uses: ./.github/actions/stage
@@ -666,15 +513,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 18
         id: stage
         uses: ./.github/actions/stage
@@ -701,15 +539,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 19
         id: stage
         uses: ./.github/actions/stage
@@ -736,15 +565,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 20
         id: stage
         uses: ./.github/actions/stage
@@ -771,15 +591,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 21
         id: stage
         uses: ./.github/actions/stage
@@ -806,15 +617,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 22
         id: stage
         uses: ./.github/actions/stage
@@ -841,15 +643,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 23
         id: stage
         uses: ./.github/actions/stage
@@ -876,15 +669,6 @@ jobs:
       - uses: actions/checkout@v5
         with:
           submodules: false
-      - name: Check out the Aerium layer
-        if: ${{ env.AERIUM_FLAVOR == 'full' }}
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          fetch-depth: 0
-          persist-credentials: false
       - name: Stage 24
         id: stage
         uses: ./.github/actions/stage

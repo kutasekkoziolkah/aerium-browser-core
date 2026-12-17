@@ -51,15 +51,6 @@ jobs:
           clean: false
           submodules: false
 
-      - name: Check out the Aerium layer
-        uses: actions/checkout@v5
-        with:
-          repository: aerium-browser/aerium-browser-ui
-          ssh-key: ${{ secrets.AERIUM_UI_KEY }}
-          path: ui
-          clean: false
-          fetch-depth: 0
-          persist-credentials: false
 
       - name: Start from scratch
         if: ${{ inputs.fresh }}
