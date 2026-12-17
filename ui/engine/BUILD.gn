@@ -3,12 +3,12 @@
 
 import("//build/config/android/rules.gni")
 
-# Material 3 (Material Components) UI with a true-black AMOLED palette.
+# Material 3 (Material Components) UI with the Purple Swag violet palette.
 # The core build adds this target to chrome_java through aerium_ui_java.
 android_library("ui_java") {
   sources = [
     "java/src/com/aeriumbrowser/android/ui/AeriumUiProvider.java",
-    "java/src/com/aeriumbrowser/android/ui/AmoledUi.java",
+    "java/src/com/aeriumbrowser/android/ui/PurpleSwagUi.java",
   ]
 
   deps = [

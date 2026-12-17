@@ -43,7 +43,9 @@ permissions:
   actions: write
 
 env:
-  AERIUM_FLAVOR: full
+  # Fork: non-full flavor skips the Telegram/release channels and puts the
+  # finished APK in the aerium-android-<arch> workflow artifact instead.
+  AERIUM_FLAVOR: core
   AERIUM_UI_DIR: ${{ format('{0}/ui', github.workspace) }}
   AERIUM_APK_BASE: aerium
   AERIUM_CHECKPOINT_KEY: ${{ secrets.AERIUM_CHECKPOINT_KEY }}

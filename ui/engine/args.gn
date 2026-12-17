@@ -1,7 +1,7 @@
 # Copyright 2026 Aerium Browser
 # SPDX-License-Identifier: GPL-3.0-only
 
-# Point chrome_java at the AMOLED Black UI library. The core patch
+# Point chrome_java at the Purple Swag UI library. The core patch
 # 0001-Add-core-build-targets.patch picks this up through
 # //aerium/bridge/bridge_sources.gni (declare_args: aerium_ui_java).
 aerium_ui_java = "//aerium/ui:ui_java"

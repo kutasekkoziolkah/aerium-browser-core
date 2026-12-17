@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: GPL-3.0-only
 #
 # Sourced by build.sh from inside the Chromium checkout, right after the core
-# apply.sh. Copies the AMOLED UI sources into aerium/ui and opens the visibility
-# of Material Components for that target.
+# apply.sh. Copies the Purple Swag UI sources into aerium/ui and opens the
+# visibility of Material Components for that target.
 
 AERIUM_ENGINE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
@@ -12,7 +12,7 @@ mkdir -p aerium/ui/java/src/com/aeriumbrowser/android/ui
 cp "$AERIUM_ENGINE_DIR/BUILD.gn" aerium/ui/BUILD.gn
 cp "$AERIUM_ENGINE_DIR/java/src/com/aeriumbrowser/android/ui/AeriumUiProvider.java" \
     aerium/ui/java/src/com/aeriumbrowser/android/ui/
-cp "$AERIUM_ENGINE_DIR/java/src/com/aeriumbrowser/android/ui/AmoledUi.java" \
+cp "$AERIUM_ENGINE_DIR/java/src/com/aeriumbrowser/android/ui/PurpleSwagUi.java" \
     aerium/ui/java/src/com/aeriumbrowser/android/ui/
 
 # Material Components is only visible to its own GN directory upstream. Let the
@@ -29,4 +29,4 @@ if old in text:
     print("[aerium] material visibility opened for //aerium/*")
 PY
 
-echo "[aerium] AMOLED UI sources staged in aerium/ui"
+echo "[aerium] Purple Swag UI sources staged in aerium/ui"

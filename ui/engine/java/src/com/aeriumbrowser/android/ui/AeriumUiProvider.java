@@ -18,7 +18,7 @@ import org.chromium.build.annotations.ServiceImpl;
 import java.util.Arrays;
 
 /**
- * Material 3 / AMOLED Black UI provider used by the Chromium build.
+ * Material 3 / Purple Swag UI provider used by the Chromium build.
  *
  * The bridge discovers it through ServiceLoader; Chromium's compile_java.py
  * generates the META-INF/services entry from the {@link ServiceImpl} annotation.
@@ -34,7 +34,7 @@ public final class AeriumUiProvider implements UiProvider {
 
     @Override
     public @Nullable SurfaceFactory surface(Slot slot) {
-        return (context, host) -> AmoledUi.create(context, mCore, host, slot);
+        return (context, host) -> PurpleSwagUi.create(context, mCore, host, slot);
     }
 
     @Override
@@ -69,11 +69,11 @@ public final class AeriumUiProvider implements UiProvider {
     @Override
     public ThemeTokens theme() {
         return new ThemeTokens(
-                0xFF000000, // background — true black
-                0xFF000000, // surface — true black
-                0xFFE6E1E5, // onSurface
-                0xFFFFD54F, // accent — egg yolk amber
-                0x33FFD54F, // haze — translucent accent
+                0xFFFEF7FF, // background — M3 light violet surface
+                0xFFFFFFFF, // surface — white cards
+                0xFF1D1B20, // onSurface
+                0xFF6750A4, // accent — M3 purple primary
+                0x336750A4, // haze — translucent accent
                 28f); // Material 3 extra-large corner
     }
 }

@@ -28,16 +28,18 @@ import com.google.android.material.card.MaterialCardView;
 import java.util.Collections;
 import java.util.EnumSet;
 
-/** Builds the AMOLED Black Material 3 surfaces used by the native browser. */
-final class AmoledUi {
-    private static final int BLACK = 0xFF000000;
-    private static final int CARD = 0xFF0B0B0D;
-    private static final int ON_SURFACE = 0xFFE6E1E5;
-    private static final int MUTED = 0xFFCAC4D0;
-    private static final int ACCENT = 0xFFFFD54F;
-    private static final int ON_ACCENT = 0xFF1C1500;
+/** Builds the Purple Swag Material 3 surfaces used by the native browser. */
+final class PurpleSwagUi {
+    // Material 3 "Purple Swag" — the classic violet tonal palette
+    // (source color #6750A4), light scheme.
+    private static final int BACKGROUND = 0xFFFEF7FF;
+    private static final int CARD = 0xFFFFFFFF;
+    private static final int ON_SURFACE = 0xFF1D1B20;
+    private static final int MUTED = 0xFF49454F;
+    private static final int ACCENT = 0xFF6750A4;
+    private static final int ON_ACCENT = 0xFFFFFFFF;
 
-    private AmoledUi() {}
+    private PurpleSwagUi() {}
 
     static View create(Context context, AeriumCore core, SurfaceHost host, Slot slot) {
         // Pick up the Material 3 theme from Material Components when it is
@@ -47,7 +49,7 @@ final class AmoledUi {
         Context c = theme == 0 ? context : new ContextThemeWrapper(context, theme);
 
         ScrollView scroll = new ScrollView(c);
-        scroll.setBackgroundColor(BLACK);
+        scroll.setBackgroundColor(BACKGROUND);
         LinearLayout box = new LinearLayout(c);
         box.setOrientation(LinearLayout.VERTICAL);
         int pad = dp(c, 24);
@@ -58,8 +60,8 @@ final class AmoledUi {
         switch (slot) {
             case SETTINGS:
                 box.addView(title(c, "Settings"));
-                box.addView(card(c, "AMOLED Black",
-                        "True black background and surface. Warm amber accent. Material 3."));
+                box.addView(card(c, "Purple Swag",
+                        "Material 3 violet palette. Light surface, purple accent."));
                 box.addView(button(c, "Clear browsing data", v -> host.open(Slot.CLEAR_DATA)));
                 box.addView(button(c, "Back to browser", v -> host.showDefault()));
                 break;

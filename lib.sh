@@ -7,6 +7,24 @@ export SCRIPT_DIR
 set_keys() {
     local dir="$SCRIPT_DIR/keys"
     mkdir -p "$dir"
+    if [ -z "${LOCAL_TEST_JKS:-}" ] || [ -z "${STORE_TEST_JKS:-}" ]; then
+        # Fork fallback: no signing secrets are configured, so generate a
+        # throwaway debug key instead. The APK is signed with it and installs
+        # on a device after any previous Aerium signature is removed.
+        echo "[aerium] LOCAL_TEST_JKS/STORE_TEST_JKS not set; generating a debug key"
+        keytool -genkeypair \
+            -keystore "$dir/test.jks" -storetype JKS \
+            -storepass aerium -keypass aerium -alias aerium \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Aerium Debug, OU=CI, O=Aerium, L=CI, ST=CI, C=US" \
+            >/dev/null 2>&1
+        cat > "$dir/local.properties" <<'PROPS'
+keyAlias=aerium
+storePassword=aerium
+keyPassword=aerium
+PROPS
+        return
+    fi
     printf '%s' "$LOCAL_TEST_JKS" | base64 -d > "$dir/local.properties"
     printf '%s' "$STORE_TEST_JKS" | base64 -d > "$dir/test.jks"
     unset LOCAL_TEST_JKS STORE_TEST_JKS
